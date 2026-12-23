@@ -1,8 +1,8 @@
 {
   "name": "ryze-linkedin-ads",
   "displayName": "LinkedIn Ads by Ryze AI",
-  "version": "1.0.0",
-  "description": "Audits LinkedIn Ads, tracks spend against budget, spots tired ads, checks Insight Tag conversions and writes ad text. Works with live account data through Ryze AI or with Campaign Manager files you upload. It can switch campaign groups, campaigns and ads on or off and change daily budgets, and the skills tell Claude to ask for your approval before every change.",
+  "version": "1.0.1",
+  "description": "LinkedIn Ads plugin for Claude by Ryze AI, for B2B marketing and lead generation. Run a LinkedIn Ads audit, review cost per lead (CPL), write LinkedIn ad copy, track budget pacing, spot creative fatigue and check the LinkedIn Insight Tag and conversion tracking. The Ryze AI LinkedIn Ads MCP reads your live campaigns, creatives, spend and conversions, or you can upload Campaign Manager exports. Ryze AI can pause ads and change budgets, only after you approve each change.",
   "author": {
     "name": "Ryze AI",
     "url": "https://www.get-ryze.ai"
