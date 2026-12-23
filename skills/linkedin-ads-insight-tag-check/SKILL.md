@@ -1,6 +1,6 @@
 ---
 name: linkedin-ads-insight-tag-check
-description: 'LinkedIn Insight Tag and conversion tracking check with Ryze AI: find out why website conversions are missing or counted twice, from the tag to the conversion rules and pages. Use when asked "LinkedIn shows zero conversions", "check my LinkedIn Insight Tag", "why does LinkedIn show more conversions than we got" or "is LinkedIn tracking working". Not for LinkedIn form leads, which do not need the tag; use linkedin-ads-audit for those.'
+description: 'LinkedIn Insight Tag and conversion tracking check: find out why website conversions are missing or counted twice, from the tag to the conversion rules and pages. Use when asked "LinkedIn shows zero conversions", "check my LinkedIn Insight Tag", "why does LinkedIn show more conversions than we got" or "is LinkedIn tracking working". Not for LinkedIn form leads, which do not need the tag; use linkedin-ads-audit for those.'
 ---
 
 # LinkedIn Insight Tag check

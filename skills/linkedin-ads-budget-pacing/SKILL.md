@@ -1,6 +1,6 @@
 ---
 name: linkedin-ads-budget-pacing
-description: 'LinkedIn Ads budget pacing with Ryze AI: compare ad spend with your monthly or flight budget, see which campaigns overspend, underspend or stall, and where a budget move makes sense. Use when asked "are we on budget on LinkedIn", "why is my LinkedIn campaign not spending", "will the LinkedIn budget run out early" or "where should I move LinkedIn budget". For lead cost and waste use linkedin-ads-audit.'
+description: 'LinkedIn Ads budget pacing: compare ad spend with your monthly or flight budget, see which campaigns overspend, underspend or stall, and where a budget move makes sense. Use when asked "are we on budget on LinkedIn", "why is my LinkedIn campaign not spending", "will the LinkedIn budget run out early" or "where should I move LinkedIn budget". For lead cost and waste use linkedin-ads-audit.'
 ---
 
 # LinkedIn Ads budget pacing
