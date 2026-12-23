@@ -1,6 +1,6 @@
 ---
 name: linkedin-ads-creative-fatigue
-description: 'Checks whether LinkedIn ads are wearing out by comparing click rate week by week, and separates a tired ad from a used-up audience or a shift in delivery. Gives one call per campaign: refresh, widen, hold or not enough data. Use when asked "are my LinkedIn ads fatigued", "why is my LinkedIn CTR dropping", "which LinkedIn ads should I replace" or "is my LinkedIn audience used up". For new text use linkedin-ads-copy.'
+description: 'LinkedIn Ads creative fatigue check with Ryze AI: compare click-through rate (CTR) week by week, and tell ad fatigue from a used-up audience or a shift in delivery. Gives one call per campaign: refresh, widen, hold or not enough data. Use when asked "are my LinkedIn ads fatigued", "why is my LinkedIn CTR dropping", "which LinkedIn ads should I replace" or "is my LinkedIn audience used up". For new text use linkedin-ads-copy.'
 ---
 
 # LinkedIn Ads creative fatigue

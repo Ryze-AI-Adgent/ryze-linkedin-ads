@@ -1,6 +1,6 @@
 ---
 name: linkedin-ads-audit
-description: 'Reviews a LinkedIn Ads account and ranks the problems by the money they touch: missing results, spend without leads, cost per lead above target, ads that are on but not serving, and cheap leads that sales rejects. Use when asked "audit my LinkedIn Ads", "why are my LinkedIn leads so expensive", "which LinkedIn campaigns waste money" or "what should I fix first on LinkedIn". For progress against a monthly budget use linkedin-ads-budget-pacing.'
+description: 'LinkedIn Ads audit with Ryze AI: find wasted spend, high cost per lead (CPL), campaigns without conversions and ads that do not serve, and rank the problems by the money they touch. Use when asked "audit my LinkedIn Ads", "why are my LinkedIn leads so expensive", "which LinkedIn campaigns waste money" or "what should I fix first on LinkedIn". For progress against a monthly budget use linkedin-ads-budget-pacing.'
 ---
 
 # LinkedIn Ads audit

@@ -1,6 +1,6 @@
 ---
 name: linkedin-ads-copy
-description: 'Writes and reviews text for LinkedIn single image ads: intro text, headlines and descriptions with character counts, one idea per version, and a plan for the first test. Learns from current ads when results are available. Use when asked "write LinkedIn ad copy", "give me new headlines for my LinkedIn ads", "which of my LinkedIn ads works best" or "is this ad text too long". For a click rate that slides over weeks use linkedin-ads-creative-fatigue.'
+description: 'LinkedIn ad copy with Ryze AI: write and review intro text, headlines and descriptions for single image ads, with character counts, one idea per version and a plan for the first test. Learns from current ads when results are available. Use when asked "write LinkedIn ad copy", "give me new headlines for my LinkedIn ads", "which of my LinkedIn ads works best" or "is this ad text too long". For a click rate that slides over weeks use linkedin-ads-creative-fatigue.'
 ---
 
 # LinkedIn Ads copy
