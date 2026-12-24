@@ -1,6 +1,6 @@
 # LinkedIn Ads by Ryze AI
 
-See where your LinkedIn Ads money goes and what to fix first. Claude checks spend, leads and conversions, tells you whether the budget will land, shows which ads are wearing out, finds gaps in conversion tracking and writes new ad text. You get short tables with the numbers behind each point. It works with your live account or with files you upload.
+See where your LinkedIn Ads money goes and what to fix first. Your AI assistant checks spend, leads and conversions, tells you whether the budget will land, shows which ads are wearing out, finds gaps in conversion tracking and writes new ad text. You get short tables with the numbers behind each point. It works with your live account or with files you upload.
 
 Ryze AI is independent of LinkedIn. LinkedIn does not make, sponsor or endorse this plugin.
 
@@ -14,7 +14,7 @@ Ryze AI is independent of LinkedIn. LinkedIn does not make, sponsor or endorse t
 
 ## Skills
 
-| Skill | Ask Claude | What you get |
+| Skill | What to ask | What you get |
 |---|---|---|
 | `linkedin-ads-audit` | "Which LinkedIn campaigns waste money?" | Problems ranked by money, with evidence and next steps |
 | `linkedin-ads-copy` | "Give me new headlines for this ad" | Ad text with character counts and one test to run. You paste it in yourself |
@@ -22,7 +22,7 @@ Ryze AI is independent of LinkedIn. LinkedIn does not make, sponsor or endorse t
 | `linkedin-ads-creative-fatigue` | "Which LinkedIn ads should I replace?" | A call per campaign: refresh, widen, hold or not enough data |
 | `linkedin-ads-insight-tag-check` | "Check my LinkedIn Insight Tag" | The likely cause of missing or double conversions, and how to fix it |
 
-If you ask for it and approve it, Claude can switch campaign groups, campaigns and ads on or off, and change a campaign's daily budget.
+If you ask for it and approve it, the assistant can switch campaign groups, campaigns and ads on or off, and change a campaign's daily budget.
 
 ## What you need
 
@@ -33,11 +33,11 @@ Some numbers are not available through the live connection, such as frequency, f
 
 ## How it connects
 
-The plugin includes one remote server, `https://tools.get-ryze.ai/mcp`, run by Ryze AI. When you first use live data, Claude asks you to sign in to Ryze AI and choose a workspace. You never paste a password or API key into the chat. Claude then sends requests to the server, and the server reads from the accounts you connected in Ryze AI.
+The plugin includes one remote server, `https://tools.get-ryze.ai/mcp`, run by Ryze AI. When you first use live data, your AI assistant asks you to sign in to Ryze AI and choose a workspace. You never paste a password or API key into the chat. The assistant then sends requests to the server, and the server reads from the accounts you connected in Ryze AI.
 
 ## What the server can do
 
-All Ryze AI plugins share one server, so it has more tools than this plugin needs. Claude can see them once you sign in. They work only on platforms you connected.
+All Ryze AI plugins share one server, so it has more tools than this plugin needs. Your assistant can see them once you sign in. They work only on platforms you connected.
 
 - **Read:** campaigns, spend and results from Google Ads, Meta Ads, Microsoft Ads, TikTok Ads and LinkedIn Ads; ads in the public Meta Ad Library; Google Analytics 4 and Search Console reports; Google Drive files and sheets; Shopify products, content and order totals; WordPress posts and pages.
 - **Change ads:** turn campaigns, ad groups or ad sets, ads and keywords on or off, change budgets and keyword bids, add keywords, create and edit Google search ads, upload images to Google Ads, and apply or dismiss Google Ads recommendations.
@@ -52,9 +52,9 @@ It has no tools that control a web browser.
 
 ## Stay in control
 
-The skills tell Claude to read first, show you every change with its old and new value, and wait for your yes. That is an instruction, not a technical lock. You can also:
+The skills tell the assistant to read first, show you every change with its old and new value, and wait for your yes. That is an instruction, not a technical lock. You can also:
 
-- open the settings of this connector in Claude and block the tools you do not want, or have Claude ask before using them;
+- open the connector settings in your AI app and, where the app allows it, block the tools you do not want or require a confirmation before they run;
 - connect only the platforms you need;
 - work from files and not sign in at all.
 

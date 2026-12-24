@@ -1,13 +1,13 @@
 {
   "name": "ryze-linkedin-ads",
   "displayName": "LinkedIn Ads by Ryze AI",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "LinkedIn Ads reporting and account review for B2B marketing and lead generation, from your own data. Reads campaign groups, campaigns, creatives, spend and conversions, and shows cost per lead (CPL), budget pacing, creative fatigue and gaps in LinkedIn Insight Tag tracking. Also drafts ad copy. Works with live LinkedIn Ads data through the Ryze AI MCP connector or with Campaign Manager exports. Pausing ads or changing budgets needs your approval.",
   "author": {
     "name": "Ryze AI",
     "url": "https://www.get-ryze.ai"
   },
-  "homepage": "https://www.get-ryze.ai/?utm_source=claude_directory&utm_medium=plugin&utm_campaign=ryze-linkedin-ads",
+  "homepage": "https://www.get-ryze.ai/?utm_source=plugin_directory&utm_medium=plugin&utm_campaign=ryze-linkedin-ads",
   "repository": "https://github.com/Ryze-AI-Adgent/ryze-linkedin-ads",
   "privacyPolicyUrl": "https://www.get-ryze.ai/privacy",
   "termsOfServiceUrl": "https://www.get-ryze.ai/terms-of-use",
